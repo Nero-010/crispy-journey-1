@@ -1,0 +1,57 @@
+site_name: "Research Notes — Sanju"        # change to your site title
+site_description: "Professional docs for my PhD / research"
+site_author: "Sanju"
+site_url: "https://your-username.github.io/my-docs"  # change when publishing
+
+repo_name: "github.com/your-username/my-docs"
+repo_url: "https://github.com/your-username/my-docs"
+edit_uri: "edit/main/docs/"
+
+theme:
+  name: material
+  language: en
+  logo: images/logo.png           # optional: put file in docs/images/
+  favicon: images/favicon.ico
+  features:
+    - navigation.instant
+    - header.autohide
+    - content.code.annotate
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+
+nav:
+  - Home: index.md
+  - Guides:
+      - "Writing style": guides/writing-style.md
+      - "Experiment Logs": guides/experiment-logs.md
+  - Papers: papers/index.md
+  - About: about.md
+  - Research: research.md
+  - Notes: notes.md
+  - Tutorials: tutorials.md
+
+plugins:
+  - search
+  - awesome-pages   # if installed
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - footnotes
+  - codehilite:
+      guess_lang: false
+
+extra_css:
+  - css/overrides.css   # optional custom styling
+
+extra_javascript:
+  - js/custom.js        # optional
+
+#extra:
+  #  social:
+    #    - type: github
+      #      link: https://github.com/your-username
+
