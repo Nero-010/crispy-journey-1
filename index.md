@@ -4,6 +4,7 @@
 ``` git push -u origin main```
 
 ### Sanity checks:
+```git remote -v```
 
 ``` git ls-remote --heads origin```
 
@@ -22,8 +23,6 @@ This tells Git:
 * To check status and confirm which repo we are currently looking:
 
 ```git status```
-
-```git remote -v```
 
 * To add file and commit, also make sure to check branch you are currently on:
 
@@ -47,4 +46,5 @@ This tells Git:
 ```git pull origin main --allow-unrelated-histories --no-rebase```
 
 ```git push -u origin main```
+
 
