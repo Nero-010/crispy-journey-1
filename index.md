@@ -40,9 +40,9 @@ This tells Git:
 
 ```git fetch origin```
 
-```git branch --set-upstream-to=origin/main  # To tell this is the final name you are going with for your branch```
+* To tell this is the final name you are going with for your branch
 
-```git pull origin main --allow-unrelated-histories```
+```git branch --set-upstream-to=origin/main ```
 
 ```git pull origin main --allow-unrelated-histories --no-rebase```
 
