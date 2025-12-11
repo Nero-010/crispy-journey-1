@@ -1,0 +1,5 @@
+site_name: Pytorch
+nav:
+  - Home: index.md
+  - Doubts: doubts.md
+  - Suggestions: suggestion.md
